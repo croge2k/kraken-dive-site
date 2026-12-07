@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Kraken Dive</title>
+<meta name="description" content="What Kraken Dive does with your data: an anonymous leaderboard, Google AdMob ads with your permission, and everything else stays on your device.">
+<style>
+  :root{--bg:#030a12;--panel:#0e1620;--ink:#eaf6ff;--muted:#8ba6b8;--accent:#f6c445;--line:#24405a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+  main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+  header{border-bottom:1px solid var(--line);padding-bottom:1.25rem;margin-bottom:2rem}
+  .mark{display:flex;align-items:center;gap:.6rem;color:var(--accent);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+  .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 .25rem rgba(246,196,69,.15)}
+  h1{font-size:1.9rem;line-height:1.2;margin:1rem 0 .5rem}
+  .meta{color:var(--muted);font-size:.9rem;margin:0}
+  h2{font-size:1.15rem;margin:2.25rem 0 .6rem}
+  h3{font-size:1rem;margin:1.5rem 0 .4rem;color:#cfe6f6}
+  p,li{color:#d5e7f3}
+  ul{padding-left:1.15rem}
+  li{margin:.35rem 0}
+  strong{color:#fff}
+  a{color:var(--accent)}
+  table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600}
+  .callout{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:.5rem;padding:1rem 1.1rem;margin:1.5rem 0}
+  .callout p:first-child{margin-top:0}
+  .callout p:last-child{margin-bottom:0}
+  footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="mark"><span class="dot"></span>Kraken Dive</div>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective December 7, 2026 · aaricon (individual developer) · <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a></p>
+</header>
+
+<p>Kraken Dive ("the game", "we", "our") is an arcade submarine game for iPhone, iPad and Android. This policy explains every piece of data the game sends off your device, why it is sent, and the controls you have. It applies to version 1.0 of the game.</p>
+
+<div class="callout">
+  <p><strong>Short version.</strong> There are no accounts and no sign-up. The game sends two things: (1) your leaderboard entry — a nickname you can change, your score and how long the run took, plus a one-way hash of your IP address for rate limiting — and (2) whatever Google AdMob needs to serve the ads shown between dives. Everything else (best score, your nickname, whether you removed ads) stays on your device. Location, contacts, photos, microphone, camera and health data are never requested or read.</p>
+</div>
+
+<h2>1. Who we are</h2>
+<p>Kraken Dive is published by aaricon, an individual developer. For any privacy question, request or complaint, email <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a>. This is the same address for data-deletion requests.</p>
+
+<h2>2. Leaderboard data (sent to our server)</h2>
+<p>If you finish a run with a score above zero, the game submits that run to the global leaderboard so other players can see it. The submission contains:</p>
+<table>
+  <thead><tr><th>Field</th><th>What it is</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Nickname</td><td>Up to 12 characters. Auto-generated (for example <code>DIVER-4821</code>) and editable in the game.</td><td>Shown next to your score on the board.</td></tr>
+    <tr><td>Score</td><td>Number of gates cleared in the run.</td><td>Ranking.</td></tr>
+    <tr><td>Run duration</td><td>Seconds the run lasted.</td><td>Rejecting impossible scores.</td></tr>
+    <tr><td>Timestamp</td><td>Server time of the submission.</td><td>Tie-breaking and abuse limits.</td></tr>
+    <tr><td>IP hash</td><td>A SHA-256 hash of your IP address with a fixed salt. The raw address is not stored.</td><td>Rate limiting (maximum 30 submissions per hour) so one device cannot flood the board.</td></tr>
+  </tbody>
+</table>
+<p><strong>Nicknames and scores are public.</strong> Anyone using the game sees the top 100 entries, so please do not put your real name, email address or anything else identifying in the nickname field. The board is not linked to any account, advertising identifier or device identifier — we cannot tell which entry belongs to which person beyond the nickname you chose.</p>
+<p>Leaderboard rows are stored in Cloudflare D1 (Cloudflare, Inc., United States). Rows are kept while the board is running; entries outside the top 1,000 are deleted automatically as the table grows. To have an entry removed, email <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a> with the nickname (and roughly when it was set) and we will delete it.</p>
+<p>The leaderboard is optional in effect: if you never finish a run, nothing is ever submitted. Your device keeps submitting only while you keep playing.</p>
+
+<h2>3. Advertising (Google AdMob)</h2>
+<p>Version 1.0 shows ads served by Google AdMob: a banner along the bottom of the screen, a full-screen ad between some dives, and an optional rewarded video you may choose to watch to continue a run. <strong>The game contains advertising; it does not contain analytics, crash-reporting or social-media SDKs.</strong></p>
+<p>To serve and measure those ads, the Google Mobile Ads SDK may collect and process:</p>
+<ul>
+  <li>a device identifier — on iOS the advertising identifier (IDFA) when you allow tracking, otherwise a non-tracking identifier; on Android the advertising ID or a resettable app-set identifier;</li>
+  <li>your IP address and coarse (IP-derived) location;</li>
+  <li>which ads were requested, shown, clicked or closed;</li>
+  <li>diagnostic and performance data such as crash logs, app launch time and hang rate.</li>
+</ul>
+<p>Google processes this data under its own terms. See <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>.</p>
+
+<h3>App Tracking Transparency (iOS)</h3>
+<p>On first launch the game asks whether it may track you across other companies' apps and websites, using Apple's standard App Tracking Transparency prompt. <strong>Ads are shown either way.</strong> If you allow it, the advertising identifier can be used to make ads more relevant to you. If you decline, ads are served without cross-app tracking and the identifier is not read. You can change the answer at any time in <em>Settings → Privacy &amp; Security → Tracking → Kraken Dive</em>; turning it off takes effect the next time the game starts.</p>
+
+<h3>Consent in the EEA, UK, Switzerland and applicable US states</h3>
+<p>Where the law requires it, the game shows Google's consent message (the User Messaging Platform) before any ad is requested, and no ad is requested unless you agree. To change or withdraw that choice later, tap the <strong>ⓘ</strong> button in the top-left corner of the game screen and choose "Privacy settings"; the same message reappears. Withdrawing consent stops personalised advertising from that point on.</p>
+
+<h3>Removing ads</h3>
+<p>Version 1.0 offers a "remove ads" option in the game; when it is used, banners and interstitials stop for that device. Removing ads does not delete data already collected by Google for ads that were shown.</p>
+
+<h2>4. Data stored only on your device</h2>
+<p>These are kept in the app's local storage and are never uploaded:</p>
+<ul>
+  <li>your best score, and the nickname you chose;</li>
+  <li>whether you have removed ads;</li>
+  <li>your leaderboard submission state.</li>
+</ul>
+<p>Uninstalling the game deletes all of it. We hold no copy and cannot restore it.</p>
+
+<h2>5. What we never collect</h2>
+<ul>
+  <li>No name, email address, phone number or postal address — there is no account system.</li>
+  <li>No precise location. The game never requests location permission.</li>
+  <li>No contacts, photos, camera, microphone, health, fitness or financial data.</li>
+  <li>No payment data. Version 1.0 does not process payments.</li>
+  <li>No browsing history, and no reading of other apps on your device.</li>
+</ul>
+
+<h2>6. Service providers</h2>
+<p>Two third parties are involved in running the game, and only for the purposes above:</p>
+<ul>
+  <li><strong>Google AdMob / Google Mobile Ads SDK</strong> — advertising. See Google's policies linked in section 3.</li>
+  <li><strong>Cloudflare Workers and D1</strong> — hosting the leaderboard endpoint and storing its rows.</li>
+</ul>
+<p>We do not sell personal information, and we do not share it with anyone else. Both providers process data in the United States and under their own standard contractual terms for international transfers.</p>
+
+<h2>7. Your choices and rights</h2>
+<ul>
+  <li><strong>Ads:</strong> change tracking permission in iOS Settings, or reset/delete your advertising ID in Android Settings → Privacy → Ads.</li>
+  <li><strong>Ad consent (EEA/UK/CH/US states):</strong> tap ⓘ in the game and open "Privacy settings".</li>
+  <li><strong>Leaderboard:</strong> email us to delete an entry; play without finishing runs and nothing new is submitted.</li>
+  <li><strong>Local data:</strong> uninstall the game.</li>
+  <li><strong>Access, correction, portability, objection:</strong> email <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a>. We answer within 30 days. Because the leaderboard holds no identifiers beyond a nickname, we may need you to tell us which nickname is yours.</li>
+</ul>
+
+<h2>8. Children</h2>
+<p>Kraken Dive is a general-audience arcade game and is not directed to children under 13. We do not knowingly collect information from children under 13. If you believe a child has submitted a leaderboard entry, email us and we will remove it. Ads are requested as general-audience ads, not as child-directed ads.</p>
+
+<h2>9. Security and retention</h2>
+<p>Leaderboard traffic is sent over HTTPS. Our server stores no account credentials because there are none. No system is perfectly secure, but there is deliberately very little to protect: a nickname, a score, a duration and a salted IP hash.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If a future version adds features that change what leaves your device — for example in-app purchases, cloud saves or a new ad network — we will update this policy and its effective date before that version ships, and the App Store and Play Store privacy disclosures will be revised to match.</p>
+
+<h2>11. Contact</h2>
+<p>aaricon · <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a></p>
+
+<footer>
+  <p>Kraken Dive contains advertising served by Google AdMob. See also <a href="support.html">Support</a>.</p>
+</footer>
+</main>
+</body>
+</html>
