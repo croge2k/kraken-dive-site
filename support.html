@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support — Kraken Dive</title>
-<meta name="description" content="Help with Kraken Dive: controls, ads and privacy settings, leaderboard nicknames, bug reports and contact.">
+<meta name="description" content="Help with Kraken Dive: controls, ads and privacy settings, the score board, bug reports and contact.">
 <style>
   :root{--bg:#030a12;--panel:#0e1620;--ink:#eaf6ff;--muted:#8ba6b8;--accent:#f6c445;--line:#24405a}
   *{box-sizing:border-box}
@@ -44,20 +44,23 @@
 
 <h2>Playing</h2>
 <h3>How do I steer the submarine?</h3>
-<p>Touch and hold anywhere to rise, release to sink. Thread the sub through the gaps between gates; each gate you clear scores a point. Running into a wall, a gate edge, a mine or the kraken ends the dive.</p>
+<p>Touch and hold anywhere to rise, release to sink. Thread the sub through the gaps between gates; each gate you clear scores a point. Running into a gate edge, a mine, a jellyfish or the kraken ends the dive.</p>
 
 <h3>What is the air gauge?</h3>
-<p>Your oxygen drains as the dive goes on and each gate you clear tops it back up. Empty air ends the run, so keep clearing gates.</p>
+<p>Your oxygen drains as the dive goes on and each gate you clear tops it back up. Air tanks dropped along the way give a bigger refill. Empty air ends the run, so keep clearing gates.</p>
 
 <h3>What happens when I die?</h3>
 <p>You get a short window to watch an optional rewarded video and continue the same run. Skip it and the run ends normally — your score is kept either way.</p>
+
+<h3>Does the game work offline?</h3>
+<p>Yes. The game is fully playable with no connection; only the ads need one.</p>
 
 <h2>Ads and privacy</h2>
 <h3>Why are there ads?</h3>
 <p>Kraken Dive is free and ads are how it is funded: a banner, an occasional full-screen break between dives, and the optional continue video you choose to watch. Ads are served by Google AdMob.</p>
 
 <h3>How do I remove ads?</h3>
-<p>The game offers a "Remove ads" option after the first ad break. Choosing it turns off banners and interstitials on that device. Note the option is stored per device, so it does not follow you to a new phone.</p>
+<p>The game offers a "Remove ads" option after the first ad break. <strong>It is free in this version</strong> — no payment is taken — and it switches off banners and interstitials on that device from then on. The setting is stored on the device, so it does not follow you to a new phone, and reinstalling the game clears it.</p>
 
 <h3>Why did the game ask to track me?</h3>
 <p>That is Apple's App Tracking Transparency prompt, which only appears if the game wants to use the advertising identifier to make ads more relevant. <strong>Declining is fine</strong> — the game and the ads work exactly the same, just with less personalised advertising. Change it later in <em>Settings → Privacy &amp; Security → Tracking → Kraken Dive</em>. On Android, reset or delete your advertising ID in <em>Settings → Privacy → Ads</em>.</p>
@@ -68,22 +71,19 @@
 <h3>An ad is blank or will not load</h3>
 <p>Ads need a network connection. If you are offline, on a captive-portal Wi-Fi, or using a blocker, the ad slot stays empty and the game skips that break — no reward or progress is lost. Rewarded continues are granted on a best-effort basis if the ad fails to load.</p>
 
-<h2>Leaderboard</h2>
+<h2>Score board</h2>
 <h3>How is my nickname chosen?</h3>
-<p>The game generates one like <code>DIVER-4821</code> the first time you play, and you can type your own on the game-over screen (up to 12 characters). It is public on the global board, so don't use your real name or anything identifying.</p>
+<p>The game generates one like <code>DIVER-4821</code> the first time you play, and you can type your own (up to 12 characters). In this version the board is stored on your device, so the nickname is only ever seen by you.</p>
 
-<h3>My score did not appear on the board</h3>
-<p>Scores are submitted only after a run with at least one point, and need a connection. A run can also be rejected if the elapsed time is too short for the score, or if more than 30 submissions arrived from one connection in an hour. Everything else is submitted within a second or two of the dive ending.</p>
+<h3>Why does the board only show my own dives?</h3>
+<p>Version 1.0 keeps the leaderboard local — no account, no upload, nothing sent anywhere. A shared worldwide board is planned for a later version; the privacy policy will be updated before that changes.</p>
 
-<h3>How do I get my leaderboard entry deleted?</h3>
-<p>Email <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a> with the nickname and roughly when you set the score, and it will be removed. Your local best score stays on your device until you uninstall.</p>
+<h3>My best score is gone</h3>
+<p>Best score, nickname and the board are stored in the app's own storage on your device. Reinstalling or clearing the app's data removes them, and they cannot be restored from our side because we never received them.</p>
 
 <h2>Data and settings</h2>
 <h3>How do I delete everything?</h3>
-<p>Uninstalling the game deletes your local data (best score, nickname, ad-free setting) immediately. Leaderboard entries are on our server and need an email request — see above.</p>
-
-<h3>Does the game work offline?</h3>
-<p>Yes. The game is fully playable with no connection; only the leaderboard and ads need one.</p>
+<p>Uninstalling the game deletes your local data (best score, nickname, board entries, ad-free setting) immediately. There is nothing on our servers to delete, because version 1.0 uploads no gameplay data. Anything the ad SDK holds can be cleared through the Google and platform controls in the "Ads and privacy" section above.</p>
 
 <h2>Reporting a bug</h2>
 <p>Useful reports include: what you were doing, what you expected, what happened instead, your device model and OS version, and a screenshot if the problem is visual. Crashes that repeat at the same moment in a run are especially useful — note roughly how many gates you had cleared.</p>

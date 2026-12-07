@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Kraken Dive</title>
-<meta name="description" content="What Kraken Dive does with your data: an anonymous leaderboard, Google AdMob ads with your permission, and everything else stays on your device.">
+<meta name="description" content="What Kraken Dive does with your data: scores stay on your device, and Google AdMob receives only what it needs to serve ads.">
 <style>
   :root{--bg:#030a12;--panel:#0e1620;--ink:#eaf6ff;--muted:#8ba6b8;--accent:#f6c445;--line:#24405a}
   *{box-sizing:border-box}
@@ -42,27 +42,16 @@
 <p>Kraken Dive ("the game", "we", "our") is an arcade submarine game for iPhone, iPad and Android. This policy explains every piece of data the game sends off your device, why it is sent, and the controls you have. It applies to version 1.0 of the game.</p>
 
 <div class="callout">
-  <p><strong>Short version.</strong> There are no accounts and no sign-up. The game sends two things: (1) your leaderboard entry — a nickname you can change, your score and how long the run took, plus a one-way hash of your IP address for rate limiting — and (2) whatever Google AdMob needs to serve the ads shown between dives. Everything else (best score, your nickname, whether you removed ads) stays on your device. Location, contacts, photos, microphone, camera and health data are never requested or read.</p>
+  <p><strong>Short version.</strong> There are no accounts and no sign-up. In version 1.0 the only data that leaves your device is what Google AdMob needs to serve the ads shown between dives. Your scores, your nickname and the leaderboard are stored on your device and are never uploaded. Location, contacts, photos, microphone, camera and health data are never requested or read.</p>
 </div>
 
 <h2>1. Who we are</h2>
 <p>Kraken Dive is published by aaricon, an individual developer. For any privacy question, request or complaint, email <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a>. This is the same address for data-deletion requests.</p>
 
-<h2>2. Leaderboard data (sent to our server)</h2>
-<p>If you finish a run with a score above zero, the game submits that run to the global leaderboard so other players can see it. The submission contains:</p>
-<table>
-  <thead><tr><th>Field</th><th>What it is</th><th>Why</th></tr></thead>
-  <tbody>
-    <tr><td>Nickname</td><td>Up to 12 characters. Auto-generated (for example <code>DIVER-4821</code>) and editable in the game.</td><td>Shown next to your score on the board.</td></tr>
-    <tr><td>Score</td><td>Number of gates cleared in the run.</td><td>Ranking.</td></tr>
-    <tr><td>Run duration</td><td>Seconds the run lasted.</td><td>Rejecting impossible scores.</td></tr>
-    <tr><td>Timestamp</td><td>Server time of the submission.</td><td>Tie-breaking and abuse limits.</td></tr>
-    <tr><td>IP hash</td><td>A SHA-256 hash of your IP address with a fixed salt. The raw address is not stored.</td><td>Rate limiting (maximum 30 submissions per hour) so one device cannot flood the board.</td></tr>
-  </tbody>
-</table>
-<p><strong>Nicknames and scores are public.</strong> Anyone using the game sees the top 100 entries, so please do not put your real name, email address or anything else identifying in the nickname field. The board is not linked to any account, advertising identifier or device identifier — we cannot tell which entry belongs to which person beyond the nickname you chose.</p>
-<p>Leaderboard rows are stored in Cloudflare D1 (Cloudflare, Inc., United States). Rows are kept while the board is running; entries outside the top 1,000 are deleted automatically as the table grows. To have an entry removed, email <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a> with the nickname (and roughly when it was set) and we will delete it.</p>
-<p>The leaderboard is optional in effect: if you never finish a run, nothing is ever submitted. Your device keeps submitting only while you keep playing.</p>
+<h2>2. Scores and the leaderboard</h2>
+<p>Kraken Dive keeps a leaderboard, but in version 1.0 <strong>it lives entirely on your device</strong>. Your best score, the nickname you choose (up to 12 characters), and the runs you finish are written to the app's local storage, and the board is filled from those local entries. Nothing is uploaded, and we never see your scores or your nickname.</p>
+<p>If a future version switches the board to a shared, worldwide one, the same information — nickname, score, run duration, timestamp, and a salted SHA-256 hash of your IP address used only for rate limiting — would be sent to our server and shown to other players. Because that would be a change in what leaves your device, this policy and its effective date will be updated before such a version ships, and you will be told in the app.</p>
+<p>So that a shared board would never expose anything personal, please never type your real name, email address or anything identifying into the nickname field.</p>
 
 <h2>3. Advertising (Google AdMob)</h2>
 <p>Version 1.0 shows ads served by Google AdMob: a banner along the bottom of the screen, a full-screen ad between some dives, and an optional rewarded video you may choose to watch to continue a run. <strong>The game contains advertising; it does not contain analytics, crash-reporting or social-media SDKs.</strong></p>
@@ -82,14 +71,14 @@
 <p>Where the law requires it, the game shows Google's consent message (the User Messaging Platform) before any ad is requested, and no ad is requested unless you agree. To change or withdraw that choice later, tap the <strong>ⓘ</strong> button in the top-left corner of the game screen and choose "Privacy settings"; the same message reappears. Withdrawing consent stops personalised advertising from that point on.</p>
 
 <h3>Removing ads</h3>
-<p>Version 1.0 offers a "remove ads" option in the game; when it is used, banners and interstitials stop for that device. Removing ads does not delete data already collected by Google for ads that were shown.</p>
+<p>The game offers a "Remove ads" option after the first ad break. It is free in version 1.0 — no payment is taken and no purchase is made — and it is remembered on the device where you chose it. Banners and interstitials stop from then on; the optional rewarded continue stays available. Removing ads does not delete data already collected by Google for ads that were shown.</p>
 
 <h2>4. Data stored only on your device</h2>
 <p>These are kept in the app's local storage and are never uploaded:</p>
 <ul>
   <li>your best score, and the nickname you chose;</li>
-  <li>whether you have removed ads;</li>
-  <li>your leaderboard submission state.</li>
+  <li>the leaderboard entries built from your own dives;</li>
+  <li>whether you have removed ads, and whether sound is muted.</li>
 </ul>
 <p>Uninstalling the game deletes all of it. We hold no copy and cannot restore it.</p>
 
@@ -98,35 +87,30 @@
   <li>No name, email address, phone number or postal address — there is no account system.</li>
   <li>No precise location. The game never requests location permission.</li>
   <li>No contacts, photos, camera, microphone, health, fitness or financial data.</li>
-  <li>No payment data. Version 1.0 does not process payments.</li>
+  <li>No payment data, and no purchases: version 1.0 has no in-app purchases.</li>
   <li>No browsing history, and no reading of other apps on your device.</li>
 </ul>
 
 <h2>6. Service providers</h2>
-<p>Two third parties are involved in running the game, and only for the purposes above:</p>
-<ul>
-  <li><strong>Google AdMob / Google Mobile Ads SDK</strong> — advertising. See Google's policies linked in section 3.</li>
-  <li><strong>Cloudflare Workers and D1</strong> — hosting the leaderboard endpoint and storing its rows.</li>
-</ul>
-<p>We do not sell personal information, and we do not share it with anyone else. Both providers process data in the United States and under their own standard contractual terms for international transfers.</p>
+<p>One third party is involved in running the game: <strong>Google AdMob / Google Mobile Ads SDK</strong>, for advertising, as described in section 3. See the Google policies linked there.</p>
+<p>We do not sell personal information, and we do not share it with anyone else. Google processes data in the United States and under its own standard contractual terms for international transfers.</p>
 
 <h2>7. Your choices and rights</h2>
 <ul>
   <li><strong>Ads:</strong> change tracking permission in iOS Settings, or reset/delete your advertising ID in Android Settings → Privacy → Ads.</li>
   <li><strong>Ad consent (EEA/UK/CH/US states):</strong> tap ⓘ in the game and open "Privacy settings".</li>
-  <li><strong>Leaderboard:</strong> email us to delete an entry; play without finishing runs and nothing new is submitted.</li>
-  <li><strong>Local data:</strong> uninstall the game.</li>
-  <li><strong>Access, correction, portability, objection:</strong> email <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a>. We answer within 30 days. Because the leaderboard holds no identifiers beyond a nickname, we may need you to tell us which nickname is yours.</li>
+  <li><strong>Scores and nickname:</strong> they exist only on your device, so deleting the game removes them.</li>
+  <li><strong>Access, correction, deletion, portability, objection:</strong> email <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a>. We answer within 30 days. In version 1.0 we hold no scores, so there is nothing on our side to retrieve or erase — but we will still help with anything the ad SDK holds where we can, and point you to Google's controls.</li>
 </ul>
 
 <h2>8. Children</h2>
-<p>Kraken Dive is a general-audience arcade game and is not directed to children under 13. We do not knowingly collect information from children under 13. If you believe a child has submitted a leaderboard entry, email us and we will remove it. Ads are requested as general-audience ads, not as child-directed ads.</p>
+<p>Kraken Dive is a general-audience arcade game and is not directed to children under 13. We do not knowingly collect information from children under 13. Ads are requested as general-audience ads, not as child-directed ads.</p>
 
 <h2>9. Security and retention</h2>
-<p>Leaderboard traffic is sent over HTTPS. Our server stores no account credentials because there are none. No system is perfectly secure, but there is deliberately very little to protect: a nickname, a score, a duration and a salted IP hash.</p>
+<p>The only network traffic the game produces is advertising, and it is sent over HTTPS. Our server stores no account credentials because there are no accounts, and in version 1.0 it stores no gameplay data at all.</p>
 
 <h2>10. Changes to this policy</h2>
-<p>If a future version adds features that change what leaves your device — for example in-app purchases, cloud saves or a new ad network — we will update this policy and its effective date before that version ships, and the App Store and Play Store privacy disclosures will be revised to match.</p>
+<p>If a future version changes what leaves your device — for example a shared leaderboard, in-app purchases or a new ad network — we will update this policy and its effective date before that version ships, and the App Store and Play Store privacy disclosures will be revised to match.</p>
 
 <h2>11. Contact</h2>
 <p>aaricon · <a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a></p>
